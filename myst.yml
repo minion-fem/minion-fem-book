@@ -46,4 +46,6 @@ project:
         - file: hpc/vtune.md
 site:
   template: book-theme
-  base_url: /minion-fem-book
+  options:
+    favicon: favicon.ico
+    base_url: /minion-fem-book
