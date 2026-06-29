@@ -12,6 +12,11 @@ project:
     - file: elements/index.md
       children:
         - file: elements/formulation.md
+        - file: elements/solid.md
+        - file: elements/structural.md
+          children:
+            - file: elements/truss.md
+            - file: elements/beam.md
         - file: elements/integration.md
         - file: elements/locking.md
     - file: materials/index.md

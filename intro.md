@@ -12,7 +12,7 @@ The goal is to show not just what the equations are, but how they are implemente
 
 ## Topics covered
 
-- **Element formulation** — isoparametric elements, strain-displacement matrix $\mathbf{B}$, geometric nonlinearity, B-bar locking fix
+- **Element formulation** — common finite-element kinematics, solid elements, structural truss and beam elements, geometric nonlinearity, B-bar locking fix
 - **Material models** — linear elasticity, J2 plasticity with return mapping, Anand viscoplasticity
 - **Nonlinear solver** — implicit Newton–Raphson, load stepping, Abaqus convergence criteria
 - **Linear algebra** — CSR sparse assembly, CHOLMOD / PETSc GAMG solver backends
